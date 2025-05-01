@@ -1,1 +1,2 @@
-
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+If you follow this link provided it will take you to kaggle where the dataset is located and if you press the download button on this page it will donload the dataset for you
